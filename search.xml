@@ -4,6 +4,35 @@
   
     
     <entry>
+      <title>反思与新笔记结构</title>
+      <link href="/posts/d92be590/"/>
+      <url>/posts/d92be590/</url>
+      
+        <content type="html"><![CDATA[<h2 id="反思"><a href="#反思" class="headerlink" title="反思"></a>反思</h2><p>经历这么多次失败，每次意识到想要改变，进步，实践下来却是三分钟热度，究其原因，是没有明确一个明确的、坚定的奋斗目标，反而是在临时起意中被各种环境因素影响，乱了心智，迷了方向，甚至否认”三分钟”前的自己。当前阶段，急需一套系统的指导思想和工作方法理论来指导接下来的路线和具体怎么走，犯错的成本越来越高，能够用来犯错的时间却越来越低。就像现在说如果二战一定是拼尽全力，但是如果只是为了弥补一战的遗憾而去二战，不可避免地会出现同一战时一样的情况(摇摆，坚持不下去，得过且过)。一套新的思路，方向是重要的，考试本身不是问题，问题在于为什么去考试，考试的意义以及它在整个宏观规划中的地位</p><p>完善笔记结构如下</p><figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br></pre></td><td class="code"><pre><span class="line">note/</span><br><span class="line">├── 00-Inbox/                # 随手丢（刷视频记一笔、零散灵感；已设为 Obsidian 默认新建目录）</span><br><span class="line">├── 01-Timeline/             # 经历主干（编年体）</span><br><span class="line">│   ├── 经历主干.md           # 总览入口：串联各阶段 → 项目 → 代表思考/博客</span><br><span class="line">│   └── 2026/</span><br><span class="line">│       ├── Daily/           # 每日记录 &amp; 思考（Mac 手记同步 / 日更博客主力池）</span><br><span class="line">│       └── Plans/           # 年 / 月 / 周 / 阶段计划</span><br><span class="line">├── 02-Projects/             # 阶段性项目（纪传体；结项后整体移入 99-Archive/）</span><br><span class="line">├── 03-Knowledge/            # 多领域知识库（不限学科，按领域建浅层目录，高频回看）</span><br><span class="line">├── 04-Inputs/               # 外部输入消化（Books/ 读书笔记、Media/ 视频与文章精读）</span><br><span class="line">├── 99-Archive/              # 归档区</span><br><span class="line">│   ├── legacy-wiki/         # 原有旧 LLM Wiki 全量文件</span><br><span class="line">│   ├── siyuan/              # 思源 20 个笔记本 883 篇（已加入 .gitignore，仅本地留档）</span><br><span class="line">│   └── unsorted/            # 两个开题 PDF（后续整合用）</span><br><span class="line">├── _assets/                 # 全局图片附件池（已设为 Obsidian 默认附件目录）</span><br><span class="line">├── _templates/              # 5 套兼容 Hexo 的轻量模板</span><br><span class="line">├── GEMINI.md                # note 仓库自动记忆规则</span><br><span class="line">└── README.md                # 新版仓库说明</span><br></pre></td></tr></table></figure><p>暂时先按这个结构来吧</p>]]></content>
+      
+      
+      <categories>
+          
+          <category> 日常 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> 反思 </tag>
+            
+            <tag> 考研 </tag>
+            
+            <tag> 笔记体系 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
       <title>实训日记-6.8</title>
       <link href="/posts/8d016ea3/"/>
       <url>/posts/8d016ea3/</url>
@@ -20,9 +49,9 @@
       
         <tags>
             
-            <tag> 实训 </tag>
-            
             <tag> 考研 </tag>
+            
+            <tag> 实训 </tag>
             
         </tags>
       
@@ -213,9 +242,9 @@
       
         <tags>
             
-            <tag> 基础知识 </tag>
-            
             <tag> tips </tag>
+            
+            <tag> 基础知识 </tag>
             
         </tags>
       
@@ -288,9 +317,9 @@
       
         <tags>
             
-            <tag> AI </tag>
-            
             <tag> 基础知识 </tag>
+            
+            <tag> AI </tag>
             
         </tags>
       
